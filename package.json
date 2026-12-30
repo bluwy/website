@@ -38,7 +38,8 @@
     "svelte": "^5.63.0",
     "typescript": "^7.1.2",
     "vite": "^8.4.6",
-    "vite-plugin-cloudflare-redirect": "^1.0.3"
+    "vite-plugin-cloudflare-redirect": "^1.0.3",
+    "wrangler": "^4.177.0"
   },
   "packageManager": "pnpm@11.9.0"
 }

@@ -1,4 +1,3 @@
-import path from 'path'
 import adapter from '@sveltejs/adapter-cloudflare'
 import { vitePreprocess } from '@sveltejs/vite-plugin-svelte'
 import { defineConfig } from 'vite'
@@ -12,9 +11,7 @@ export default defineConfig({
     unocss({ inspector: false }),
     sveltekit({
       preprocess: [vitePreprocess()],
-      adapter: adapter({
-        routes: { exclude: ['<all>', '/sponsor', '/sponsors', '/todo'] }
-      })
+      adapter: adapter()
     }),
     markdown(),
     // SvelteKit forces it to be in the project root
