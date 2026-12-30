@@ -11,7 +11,30 @@ export default defineConfig({
     unocss({ inspector: false }),
     sveltekit({
       preprocess: [vitePreprocess()],
-      adapter: adapter()
+      adapter: adapter({
+        routes: {
+          include: ['/*'],
+          exclude: [
+            '<build>',
+            '<files>',
+            // Prerendered
+            '/blog',
+            '/blog/*',
+            '/notes',
+            '/notes/*',
+            '/projects',
+            '/projects/*',
+            '/talks',
+            '/talks/*',
+            '/uses',
+            '/uses/*',
+            // Redirects
+            '/sponsor',
+            '/sponsors',
+            '/todo'
+          ]
+        }
+      })
     }),
     markdown(),
     // SvelteKit forces it to be in the project root

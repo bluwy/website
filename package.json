@@ -22,7 +22,7 @@
   "devDependencies": {
     "@bluwy/rollup-plugin-markdown": "workspace:*",
     "@resvg/resvg-js": "^2.6.2",
-    "@sveltejs/adapter-cloudflare": "^10.1.0",
+    "@sveltejs/adapter-cloudflare": "^8.0.3",
     "@sveltejs/kit": "^3.7.0",
     "@sveltejs/vite-plugin-svelte": "^7.4.0",
     "@unocss/core": "^66.15.0",
@@ -31,7 +31,6 @@
     "@unocss/preset-wind3": "^66.15.0",
     "@unocss/reset": "^66.15.0",
     "@unocss/vite": "^66.15.0",
-    "cf": "^1.4.0",
     "prettier": "^3.10.3",
     "prettier-plugin-svelte": "^4.2.0",
     "satori": "^0.67.1",
@@ -39,7 +38,8 @@
     "svelte": "^5.63.0",
     "typescript": "^7.1.2",
     "vite": "^8.4.6",
-    "vite-plugin-cloudflare-redirect": "^1.0.3"
+    "vite-plugin-cloudflare-redirect": "^1.0.3",
+    "wrangler": "^4.177.0"
   },
   "packageManager": "pnpm@11.9.0"
 }
