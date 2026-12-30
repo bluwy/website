@@ -1,7 +1,7 @@
 <script>
   import { page } from '$app/state'
-  import logo from '$assets/images/logo.svg'
-  import { links } from '$data/nav'
+  import logo from '#assets/images/logo.svg'
+  import { links } from '#data/nav'
 
   let scrollY = $state(0)
 

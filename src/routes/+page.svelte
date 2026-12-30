@@ -1,7 +1,7 @@
 <script>
-  import Hero from '$lib/Hero.svelte'
-  import { formatDate } from '$lib/utils'
-  import Head from '$lib/Head.svelte'
+  import Hero from '#lib/Hero.svelte'
+  import { formatDate } from '#lib/utils.js'
+  import Head from '#lib/Head.svelte'
 
   /**
    * @typedef {Object} Props

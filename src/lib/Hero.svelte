@@ -1,5 +1,5 @@
 <script>
-  import { socials } from '$data/socials'
+  import { socials } from '#data/socials'
   import Icon from './Icon.svelte'
 </script>
 

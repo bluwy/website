@@ -1,6 +1,6 @@
 <script>
-  import Head from '$lib/Head.svelte'
-  import { formatDate } from '$lib/utils'
+  import Head from '#lib/Head.svelte'
+  import { formatDate } from '#lib/utils.js'
 
   /**
    * @typedef {Object} Props

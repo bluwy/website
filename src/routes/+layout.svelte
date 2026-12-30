@@ -1,13 +1,13 @@
 <script>
   import { navigating, page } from '$app/state'
-  import Icons from '$lib/Icons.svelte'
-  import Nav from '$lib/Nav.svelte'
-  import Footer from '$lib/Footer.svelte'
-  import LoadingBar from '$lib/LoadingBar.svelte'
+  import Icons from '#lib/Icons.svelte'
+  import Nav from '#lib/Nav.svelte'
+  import Footer from '#lib/Footer.svelte'
+  import LoadingBar from '#lib/LoadingBar.svelte'
   import '@unocss/reset/tailwind.css'
   import 'virtual:uno.css'
-  import '$lib/global.pcss'
-  import '$data/assets'
+  import '#lib/global.pcss'
+  import '#data/assets'
   /**
    * @typedef {Object} Props
    * @property {import('svelte').Snippet} [children]

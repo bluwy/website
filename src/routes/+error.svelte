@@ -1,5 +1,5 @@
 <script>
-  import Head from '$lib/Head.svelte'
+  import Head from '#lib/Head.svelte'
 
   const sentences = [
     `There's nothing here. I promise.`,

@@ -1,7 +1,7 @@
 <script>
-  import Head from '$lib/Head.svelte'
-  import ToggleTag from '$lib/ToggleTag.svelte'
-  import ToggleTagSelect from '$lib/ToggleTagSelect.svelte'
+  import Head from '#lib/Head.svelte'
+  import ToggleTag from '#lib/ToggleTag.svelte'
+  import ToggleTagSelect from '#lib/ToggleTagSelect.svelte'
 
   /**
    * @typedef {Object} Props

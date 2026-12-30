@@ -1,6 +1,6 @@
 <script>
-  import Head from '$lib/Head.svelte'
-  import PaginationCard from '$lib/PaginationCard.svelte'
+  import Head from '#lib/Head.svelte'
+  import PaginationCard from '#lib/PaginationCard.svelte'
 
   /**
    * @typedef {Object} Props

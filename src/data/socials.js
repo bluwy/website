@@ -1,9 +1,9 @@
-import githubIcon from '$assets/images/social-icons/github.svg?raw'
-// import redditIcon from '$assets/images/social-icons/reddit.svg?raw'
-import blueskyIcon from '$assets/images/social-icons/bluesky.svg?raw'
-import twitterIcon from '$assets/images/social-icons/twitter.svg?raw'
-import mastodonIcon from '$assets/images/social-icons/mastodon.svg?raw'
-import linkedinIcon from '$assets/images/social-icons/linkedin.svg?raw'
+import githubIcon from '#assets/images/social-icons/github.svg?raw'
+// import redditIcon from '#assets/images/social-icons/reddit.svg?raw'
+import blueskyIcon from '#assets/images/social-icons/bluesky.svg?raw'
+import twitterIcon from '#assets/images/social-icons/twitter.svg?raw'
+import mastodonIcon from '#assets/images/social-icons/mastodon.svg?raw'
+import linkedinIcon from '#assets/images/social-icons/linkedin.svg?raw'
 
 export const socials = [
   {

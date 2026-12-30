@@ -1,5 +1,5 @@
-import { posts } from '$data/posts'
-import { projects } from '$data/projects'
+import { posts } from '#data/posts'
+import { projects } from '#data/projects'
 
 /**
  * @typedef {{

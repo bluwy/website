@@ -1,3 +1,6 @@
+import path from 'path'
+import adapter from '@sveltejs/adapter-cloudflare'
+import { vitePreprocess } from '@sveltejs/vite-plugin-svelte'
 import { defineConfig } from 'vite'
 import { sveltekit } from '@sveltejs/kit/vite'
 import unocss from '@unocss/vite'
@@ -7,7 +10,12 @@ import { cloudflareRedirect } from 'vite-plugin-cloudflare-redirect'
 export default defineConfig({
   plugins: [
     unocss({ inspector: false }),
-    sveltekit(),
+    sveltekit({
+      preprocess: [vitePreprocess()],
+      adapter: adapter({
+        routes: { exclude: ['<all>', '/sponsor', '/sponsors', '/todo'] }
+      })
+    }),
     markdown(),
     // SvelteKit forces it to be in the project root
     cloudflareRedirect({ redirectsFile: './_redirects' }),

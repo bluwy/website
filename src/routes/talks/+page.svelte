@@ -1,6 +1,6 @@
 <script>
-  import { talks } from '$data/talks'
-  import Head from '$lib/Head.svelte'
+  import { talks } from '#data/talks'
+  import Head from '#lib/Head.svelte'
 
   /**
    * @param {string} url
