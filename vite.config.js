@@ -16,7 +16,11 @@ export default defineConfig({
           include: ['/*'],
           exclude: [
             '<build>',
-            '<files>',
+            // Static
+            '/favicon.png',
+            '/resume.pdf',
+            '/avatar-1.jpg',
+            '/avatar-2.jpg',
             // Prerendered
             '/blog',
             '/blog/*',
