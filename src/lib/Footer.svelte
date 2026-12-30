@@ -21,7 +21,7 @@
           </a>
         {/each}
       </div>
-      <div class="flex-shrink">&copy; Bjorn Lu 2025</div>
+      <div class="flex-shrink">&copy; Bjorn Lu {new Date().getFullYear()}</div>
     </div>
   </div>
 </footer>
