@@ -33,7 +33,11 @@ export default function rollupPluginMarkdown() {
 
       const markdownExports = `export const markdownHtml = ${rawMarkdown}`
 
-      return imagesImport + '\n' + processedDataExports + '\n' + markdownExports
+      return {
+        code:
+          imagesImport + '\n' + processedDataExports + '\n' + markdownExports,
+        map: null
+      }
     }
   }
 }
